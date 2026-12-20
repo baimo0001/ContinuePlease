@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "ContinuePlease – AI 对话接力助手",
+  "short_name": "ContinuePlease",
+  "description": "在 ChatGPT、Claude、Gemini 之间接续对话。导出原文，在本地提取要点、标注已弃用方案并生成接力提示词。",
+  "version": "0.1.4",
+  "action": {
+    "default_title": "ContinuePlease",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "permissions": ["activeTab", "scripting"],
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; object-src 'none'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+  }
+}
